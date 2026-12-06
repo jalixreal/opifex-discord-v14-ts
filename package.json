@@ -1,0 +1,42 @@
+{
+  "name": "opifex-discord-v14-ts",
+  "version": "1.0.0",
+  "description": "Opifex Discord.js v14 TypeScript Starter — All-in-one modular bot with Moderation, Anti-Raid Guard, AutoMod, Private Voice Rooms, Activity Analytics, Canvas Cards, and Components V2 UI.",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run build && tsx scripts/check.ts"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discordjs",
+    "discordjs-v14",
+    "typescript",
+    "components-v2",
+    "canvas",
+    "moderation",
+    "automod",
+    "guard",
+    "opifex"
+  ],
+  "author": "Jalix <https://github.com/jalixreal>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.97",
+    "discord.js": "^14.26.2",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

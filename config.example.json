@@ -1,0 +1,41 @@
+{
+  "_info": "Copy this file to config.json (or use the interactive .setup command in Discord). Leave any ID empty to disable that feature.",
+  "prefix": ".",
+  "ownerIds": [
+    "YOUR_DISCORD_USER_ID"
+  ],
+  "presence": {
+    "status": "dnd",
+    "text": "Opifex Technologies"
+  },
+  "colors": {
+    "main": "#2b2d31",
+    "success": "#57f287",
+    "danger": "#ed4245",
+    "warning": "#fee75c"
+  },
+  "roles": {
+    "staffRoleIds": ["STAFF_ROLE_ID_FOR_SAY_SICIL_MUTE"],
+    "banRoleIds": ["ROLE_ID_ALLOWED_TO_BAN"],
+    "muteRoleIds": ["ROLE_ID_ALLOWED_TO_MUTE"],
+    "muteRoleId": "OPTIONAL_MUTE_ROLE_ID_OR_EMPTY_FOR_DISCORD_TIMEOUT",
+    "guardPreservedRoleIds": ["ROLE_IDS_GUARD_WILL_NOT_STRIP_ON_PUNISHMENT"]
+  },
+  "channels": {
+    "modLogChannelId": "MODERATION_LOG_CHANNEL_ID",
+    "guardLogChannelId": "GUARD_LOG_CHANNEL_ID",
+    "automodLogChannelId": "AUTOMOD_LOG_CHANNEL_ID",
+    "privateRoomLogChannelId": "PRIVATE_ROOM_LOG_CHANNEL_ID",
+    "welcomeChannelId": "WELCOME_GOODBYE_CARD_CHANNEL_ID"
+  },
+  "privateRoom": {
+    "createChannelId": "VOICE_CHANNEL_ID_FOR_JOIN_TO_CREATE",
+    "defaultLimit": 0
+  },
+  "say": {
+    "serverTag": "OPTIONAL_SERVER_TAG_TO_COUNT_IN_SAY"
+  },
+  "trustedBotIds": [
+    "TRUSTED_BOT_USER_ID_EXEMPT_FROM_GUARD"
+  ]
+}
