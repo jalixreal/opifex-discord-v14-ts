@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08080d"/>
+      <stop offset="55%" stop-color="#101018"/>
+      <stop offset="100%" stop-color="#151026"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0%" stop-color="#7c6cff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#7c6cff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#7c6cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.65" cy="0.78" r="0.30">
+      <stop offset="0%" stop-color="#3ddc97" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3ddc97" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="400" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="16" fill="url(#glowPurple)"/>
+  <rect width="1280" height="400" rx="16" fill="url(#glowGreen)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="15.25" stroke="#23232f" stroke-width="1.5"/>
+
+  <!-- Right Feature Module Cards -->
+  <g transform="translate(760, 74)">
+    <rect x="0" y="0" width="215" height="72" rx="10" fill="#121122" stroke="#7c6cff" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="22" cy="26" r="4.5" fill="#3ddc97"/>
+    <text x="36" y="30" fill="#ececf1" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Anti-Raid Guard</text>
+    <text x="20" y="54" fill="#9898a6" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5">Channel · Role · Whitelist</text>
+
+    <rect x="233" y="0" width="215" height="72" rx="10" fill="#101018" stroke="#30303e" stroke-width="1.5"/>
+    <circle cx="255" cy="26" r="4.5" fill="#7c6cff"/>
+    <text x="269" y="30" fill="#ececf1" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">AutoMod &amp; Mod</text>
+    <text x="253" y="54" fill="#9898a6" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5">Ban · Mute · Sicil · Setup</text>
+
+    <rect x="0" y="90" width="215" height="72" rx="10" fill="#101018" stroke="#30303e" stroke-width="1.5"/>
+    <circle cx="22" cy="116" r="4.5" fill="#b9adff"/>
+    <text x="36" y="120" fill="#ececf1" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Canvas Engine</text>
+    <text x="20" y="144" fill="#9898a6" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5">Spotify · Ship · Welcome</text>
+
+    <rect x="233" y="90" width="215" height="72" rx="10" fill="#101018" stroke="#30303e" stroke-width="1.5"/>
+    <circle cx="255" cy="116" r="4.5" fill="#60a5fa"/>
+    <text x="269" y="120" fill="#ececf1" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Private Rooms</text>
+    <text x="253" y="144" fill="#9898a6" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5">Join-to-Create · Panel UI</text>
+
+    <rect x="0" y="180" width="448" height="68" rx="10" fill="#0f1716" stroke="#3ddc97" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="22" cy="214" r="5" fill="#3ddc97"/>
+    <text x="38" y="210" fill="#ececf1" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Components V2 + TypeScript Architecture</text>
+    <text x="38" y="230" fill="#3ddc97" font-family="JetBrains Mono, Consolas, monospace" font-size="11">17 Commands · 10 Services · Zero Hardcoded Secrets</text>
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(80, 88)">
+    <rect x="0" y="0" width="212" height="30" rx="15" fill="#7c6cff" fill-opacity="0.14" stroke="#7c6cff" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#7c6cff"/>
+    <text x="32" y="19.5" fill="#b9adff" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">OPIFEX TECHNOLOGIES</text>
+
+    <text x="0" y="94" fill="#ececf1" font-family="Inter, Segoe UI, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.4">Opifex Discord v14</text>
+    <text x="0" y="142" fill="#9898a6" font-family="Inter, Segoe UI, sans-serif" font-size="21" font-weight="400">TypeScript Bot Starter · Components V2 &amp; Canvas</text>
+
+    <g transform="translate(0, 180)">
+      <rect x="0" y="0" width="118" height="32" rx="8" fill="#16161e" stroke="#23232f"/>
+      <text x="59" y="20.5" text-anchor="middle" fill="#ececf1" font-family="JetBrains Mono, Consolas, monospace" font-size="12">TypeScript</text>
+      <rect x="130" y="0" width="132" height="32" rx="8" fill="#16161e" stroke="#23232f"/>
+      <text x="196" y="20.5" text-anchor="middle" fill="#ececf1" font-family="JetBrains Mono, Consolas, monospace" font-size="12">discord.js v14</text>
+      <rect x="274" y="0" width="144" height="32" rx="8" fill="#16161e" stroke="#23232f"/>
+      <text x="346" y="20.5" text-anchor="middle" fill="#ececf1" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Components V2</text>
+    </g>
+  </g>
+</svg>
